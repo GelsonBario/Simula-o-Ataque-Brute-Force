@@ -6,11 +6,11 @@
 ### 2. Topologia e Ambiente de Rede
 ### Para garantir o isolamento e evitar que o tráfego de ataque interferisse na rede real, utilizamos o VirtualBox em um modo de rede isolada.
 
-- Atacante: Kali Linux (IP: 10.0.0.1)
+### - Atacante: Kali Linux (IP: 10.0.0.1)
 
-- Alvo: Metasploitable 2 (IP: 10.0.0.2)
+### - Alvo: Metasploitable 2 (IP: 10.0.0.2)
 
-- Modo de Rede: Rede Interna (intnet)
+### - Modo de Rede: Rede Interna (intnet)
 
 ![Texto Alternativo](./images/img-01.png)
 
